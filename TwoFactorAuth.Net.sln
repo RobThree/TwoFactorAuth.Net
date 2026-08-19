@@ -12,12 +12,6 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution 
 EndProject
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "TwoFactorAuth.Net", "TwoFactorAuth.Net\TwoFactorAuth.Net.csproj", "{97D727F6-BE64-4C2D-98EE-A2CB2868E578}"
 EndProject
-Project("{7CF6DF6D-3B04-46F8-A40B-537D21BCA0B4}") = "TwoFactorAuth.Net.Documentation", "TwoFactorAuth.Net.Documentation\TwoFactorAuth.Net.Documentation.shfbproj", "{7BA8061F-0BF1-4B16-B32B-92E6CA5EAFE5}"
-	ProjectSection(ProjectDependencies) = postProject
-		{27D322AA-FE45-4E0B-ADBF-74D6AD0DCBF7} = {27D322AA-FE45-4E0B-ADBF-74D6AD0DCBF7}
-		{97D727F6-BE64-4C2D-98EE-A2CB2868E578} = {97D727F6-BE64-4C2D-98EE-A2CB2868E578}
-	EndProjectSection
-EndProject
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "TwoFactorAuth.Net.QRCoder", "TwoFactorAuth.Net.QRCoder\TwoFactorAuth.Net.QRCoder.csproj", "{27D322AA-FE45-4E0B-ADBF-74D6AD0DCBF7}"
 	ProjectSection(ProjectDependencies) = postProject
 		{97D727F6-BE64-4C2D-98EE-A2CB2868E578} = {97D727F6-BE64-4C2D-98EE-A2CB2868E578}
@@ -41,10 +35,6 @@ Global
 		{97D727F6-BE64-4C2D-98EE-A2CB2868E578}.Release|Any CPU.Build.0 = Release|Any CPU
 		{97D727F6-BE64-4C2D-98EE-A2CB2868E578}.ReleaseWithDocumentation|Any CPU.ActiveCfg = ReleaseWithDocumentation|Any CPU
 		{97D727F6-BE64-4C2D-98EE-A2CB2868E578}.ReleaseWithDocumentation|Any CPU.Build.0 = ReleaseWithDocumentation|Any CPU
-		{7BA8061F-0BF1-4B16-B32B-92E6CA5EAFE5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{7BA8061F-0BF1-4B16-B32B-92E6CA5EAFE5}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{7BA8061F-0BF1-4B16-B32B-92E6CA5EAFE5}.ReleaseWithDocumentation|Any CPU.ActiveCfg = ReleaseWithDocumentation|Any CPU
-		{7BA8061F-0BF1-4B16-B32B-92E6CA5EAFE5}.ReleaseWithDocumentation|Any CPU.Build.0 = ReleaseWithDocumentation|Any CPU
 		{27D322AA-FE45-4E0B-ADBF-74D6AD0DCBF7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
 		{27D322AA-FE45-4E0B-ADBF-74D6AD0DCBF7}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{27D322AA-FE45-4E0B-ADBF-74D6AD0DCBF7}.Release|Any CPU.ActiveCfg = Release|Any CPU

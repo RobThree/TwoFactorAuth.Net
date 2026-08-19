@@ -197,3 +197,6 @@ FakesAssemblies/
 
 # Sandcastle Helpfilebuilder output
 *.chm
+
+# JetBrains Rider
+.idea/
